@@ -73,7 +73,8 @@ Diabetes_Prediction/
 ├── app.py
 ├── diabetes_model.pkl
 ├── requirements.txt
-├── Diabetes_Prediction.png
+├── diabetes_binary_5050split_health_indicators_BRFSS2015.csv
+├── Diabetes_Prediction_ML.ipynb
 └── README.md
 ```
 
